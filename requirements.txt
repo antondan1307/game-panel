@@ -1,0 +1,2 @@
+# Requirements for Game Panel
+# No external dependencies needed - uses built-in tkinter
